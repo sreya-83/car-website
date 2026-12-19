@@ -1,0 +1,13 @@
+{
+  "name": "Sourav Bera Travels",
+  "short_name": "SB Travels",
+  "description": "Scorpio (All India Permit) and Maruti car rental in Chandipur, Purba Medinipur.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#08080c",
+  "theme_color": "#08080c",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

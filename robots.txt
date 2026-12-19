@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sreya-83.github.io/car-website/sitemap.xml
